@@ -1,2 +1,0 @@
-app_streamlit
-google.generativeai
